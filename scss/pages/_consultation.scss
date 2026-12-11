@@ -313,6 +313,66 @@ body.consultation-page,
     flex-wrap: wrap;
 }
 
+.ct-consult-highlight {
+    margin: 18px 0 0;
+    padding: 18px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 14px;
+    max-width: 920px;
+}
+
+.ct-consult-highlight-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    flex-wrap: wrap;
+}
+
+.ct-consult-highlight-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 12px;
+    border-radius: 999px;
+    background: #c8f542;
+    color: #0a0a0a;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.ct-consult-highlight-note {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 13px;
+}
+
+.ct-consult-highlight-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px 16px;
+
+    li {
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+        color: #f5f1e8;
+        font-size: 14px;
+        line-height: 1.55;
+    }
+}
+
+.ct-consult-highlight-num {
+    color: #c8f542;
+    font-weight: 700;
+    min-width: 18px;
+}
+
 // perforated ticket stub
 .ct-ticket {
     width: 150px;
@@ -473,6 +533,78 @@ body.consultation-page,
     max-width: 440px;
 }
 
+.ct-charge-list {
+    margin: 0 0 28px;
+    padding: 22px 24px;
+    border: 1px solid rgba(10, 10, 10, 0.12);
+    border-radius: 16px;
+    background: #f7f7f2;
+}
+
+.ct-charge-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+.ct-charge-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 12px;
+    border-radius: 999px;
+    background: #c8f542;
+    color: #0a0a0a;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.ct-charge-note {
+    margin: 10px 0 0;
+    color: #444;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.ct-charge-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+}
+
+.ct-charge-item {
+    padding: 14px 16px;
+    background: #fff;
+    border: 1px solid rgba(10, 10, 10, 0.08);
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    align-items: flex-start;
+
+    strong {
+        display: block;
+        color: #111;
+        font-size: 14px;
+    }
+
+    span {
+        color: #666;
+        font-size: 12px;
+    }
+}
+
+.ct-charge-price {
+    font-weight: 800;
+    color: #111;
+    white-space: nowrap;
+}
+
 .ct-topic-list {
 
     margin: 0 auto;
@@ -498,6 +630,7 @@ body.consultation-page,
     position: relative;
     transition: background 0.25s ease, color 0.25s ease;
     width: 100%;
+    text-decoration: none;
 
     &:hover {
         background: #0a0a0a;
@@ -510,6 +643,10 @@ body.consultation-page,
 
         .ct-topic-main small {
             color: rgba(245, 222, 179, 0.65);
+        }
+
+        .ct-topic-benefit {
+            color: rgba(245, 222, 179, 0.72);
         }
 
         .ct-topic-go {
@@ -559,12 +696,19 @@ body.consultation-page,
         font-weight: 900;
         letter-spacing: -0.02em;
         line-height: 1;
+        display: block;
     }
 
     small {
         font-size: 0.95rem;
         color: rgba(10, 10, 10, 0.6);
     }
+}
+
+.ct-topic-benefit {
+    display: block;
+    margin-top: 8px;
+    color: #4f5a2a;
 }
 
 .ct-topic-go {
