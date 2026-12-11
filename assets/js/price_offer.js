@@ -139,29 +139,7 @@ function revealHero() {
       .fromTo('.pc-stat', { y: 30, opacity: 0 }, { y: 0, opacity: 1, duration: 0.7, stagger: 0.08 }, '-=0.5');
 }
 
-// ============================================
-// DEAL COUNTDOWN - fixed deadline
-// ============================================
-const deadline = new Date('2026-12-31T23:59:59+06:00').getTime();
-const pad = (n) => String(n).padStart(2, '0');
-
-function tickCountdown() {
-    const diff = Math.max(0, deadline - Date.now());
-    const d = Math.floor(diff / 86400000);
-    const h = Math.floor((diff % 86400000) / 3600000);
-    const m = Math.floor((diff % 3600000) / 60000);
-    const s = Math.floor((diff % 60000) / 1000);
-
-    [['pcDD', 'pcDD2', d], ['pcHH', 'pcHH2', h], ['pcMM', 'pcMM2', m], ['pcSS', 'pcSS2', s]].forEach(([a, b, v]) => {
-        const ea = document.getElementById(a);
-        const eb = document.getElementById(b);
-        if (ea) ea.textContent = pad(v);
-        if (eb) eb.textContent = pad(v);
-    });
-}
-
-tickCountdown();
-setInterval(tickCountdown, 1000);
+// Countdown removed (no offer end date).
 
 // ============================================
 // SCROLL PROGRESS
