@@ -5957,6 +5957,221 @@ body.home-page,
     bottom: 24px;
   }
 }
+.home-innovation {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 90px 40px;
+  background: #0a0a0a;
+  color: #f5f1e8;
+  overflow: hidden;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+.home-innovation .home-innovation-bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.home-innovation .home-innovation-word {
+  position: absolute;
+  right: -2vw;
+  bottom: -3vw;
+  font-size: clamp(90px, 16vw, 280px);
+  line-height: 0.85;
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255, 255, 255, 0.08);
+  text-transform: uppercase;
+}
+.home-innovation .home-innovation-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(200, 245, 66, 0.2);
+}
+.home-innovation .home-innovation-ring--a {
+  width: 320px;
+  height: 320px;
+  top: -80px;
+  left: -60px;
+}
+.home-innovation .home-innovation-ring--b {
+  width: 180px;
+  height: 180px;
+  top: 40px;
+  left: 120px;
+  border-color: rgba(255, 255, 255, 0.1);
+}
+.home-innovation .home-innovation-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  margin: 0 auto;
+}
+.home-innovation .home-innovation-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+.home-innovation .home-innovation-title {
+  margin: 14px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.home-innovation .home-innovation-title-line {
+  display: block;
+  font-size: clamp(52px, 8.2vw, 138px);
+  line-height: 0.9;
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  color: #f5f1e8;
+}
+.home-innovation .home-innovation-title-line--stroke {
+  color: transparent;
+  -webkit-text-stroke: 1.5px #f5f1e8;
+}
+.home-innovation .home-innovation-title-line--lime {
+  color: #c8f542;
+}
+.home-innovation .home-innovation-side {
+  max-width: 460px;
+}
+.home-innovation .home-innovation-side p {
+  margin: 0 0 16px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: rgba(245, 241, 232, 0.72);
+}
+.home-innovation .home-innovation-marquee {
+  margin: 24px -40px 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 14px 0;
+  overflow: hidden;
+}
+.home-innovation .home-innovation-track {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  width: -moz-max-content;
+  width: max-content;
+  animation: homeInnovMarquee 24s linear infinite;
+}
+.home-innovation .home-innovation-track span {
+  font-size: clamp(18px, 2.2vw, 34px);
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  color: #f5f1e8;
+}
+.home-innovation .home-innovation-track i {
+  color: #c8f542;
+  font-size: 14px;
+}
+.home-innovation .home-innovation-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14px;
+}
+.home-innovation .home-innovation-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 220px;
+  padding: 22px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+  text-decoration: none;
+  color: inherit;
+  overflow: hidden;
+  transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+.home-innovation .home-innovation-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(200, 245, 66, 0.55);
+  background: linear-gradient(180deg, rgba(200, 245, 66, 0.12), rgba(255, 255, 255, 0.02));
+}
+.home-innovation .home-innovation-card h3 {
+  margin: 0;
+  font-size: clamp(24px, 2.2vw, 38px);
+  line-height: 0.92;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+  color: #f5f1e8;
+}
+.home-innovation .home-innovation-card--lime {
+  background: #c8f542;
+  border-color: #c8f542;
+}
+.home-innovation .home-innovation-card--lime .home-innovation-num,
+.home-innovation .home-innovation-card--lime .home-innovation-tag,
+.home-innovation .home-innovation-card--lime h3 {
+  color: #0a0a0a;
+}
+.home-innovation .home-innovation-card--lime:hover {
+  background: #d7fb5f;
+}
+.home-innovation .home-innovation-num {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: rgba(245, 241, 232, 0.45);
+  margin-bottom: auto;
+}
+.home-innovation .home-innovation-tag {
+  display: inline-block;
+  margin: 20px 0 12px;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+  color: #c8f542;
+}
+@keyframes homeInnovMarquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@media (max-width: 1200px) {
+  .home-innovation .home-innovation-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .home-innovation {
+    min-height: auto;
+    padding: 80px 24px;
+  }
+  .home-innovation .home-innovation-marquee {
+    margin-left: -24px;
+    margin-right: -24px;
+  }
+  .home-innovation .home-innovation-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .home-innovation .home-innovation-card {
+    min-height: 180px;
+  }
+}
+@media (max-width: 480px) {
+  .home-innovation .home-innovation-grid {
+    grid-template-columns: 1fr;
+  }
+  .home-innovation .home-innovation-title-line {
+    font-size: 52px;
+  }
+}
+
 html:has(body.about-page) {
   overflow-x: clip;
 }
@@ -30596,6 +30811,25 @@ body.innovation-page,
   opacity: 1;
   transform: translateY(0);
 }
+.project-9 .hero [data-reveal] {
+  opacity: 1;
+  transform: none;
+}
+.project-9 .hero .hero-title .word {
+  opacity: 1;
+  transform: none;
+  color: #0e0e12;
+}
+.project-9 .hero .hero-title .word--indigo {
+  color: #3b2bff;
+}
+.project-9 .hero .hero-title .word--stroke {
+  color: transparent;
+  -webkit-text-stroke: 2.5px #0e0e12;
+}
+.project-9 .hero .hero-title .word--small {
+  color: #6b675c;
+}
 
 .project-9 .noise {
   position: fixed;
@@ -30926,8 +31160,8 @@ body.innovation-page,
 }
 .project-9 .hero .hero-desc {
   font-size: clamp(1.05rem, 1.7vw, 1.35rem);
-  line-height: 1.6;
-  color: #6b675c;
+  line-height: 1.7;
+  color: #0e0e12;
   max-width: 60ch;
 }
 .project-9 .hero .hero-desc strong {

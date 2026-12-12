@@ -240,6 +240,30 @@ $p9-mono: "Alegreya Sans SC", sans-serif;
         opacity: 1;
         transform: translateY(0);
     }
+
+    .hero [data-reveal] {
+        opacity: 1;
+        transform: none;
+    }
+
+    .hero .hero-title .word {
+        opacity: 1;
+        transform: none;
+        color: $p9-ink;
+    }
+
+    .hero .hero-title .word--indigo {
+        color: $p9-indigo;
+    }
+
+    .hero .hero-title .word--stroke {
+        color: transparent;
+        -webkit-text-stroke: 2.5px $p9-ink;
+    }
+
+    .hero .hero-title .word--small {
+        color: $p9-muted;
+    }
 }
 
 // ---------- NOISE / PROGRESS / CURSOR / LOADER ----------
@@ -625,8 +649,8 @@ $p9-mono: "Alegreya Sans SC", sans-serif;
 
         .hero-desc {
             font-size: clamp(1.05rem, 1.7vw, 1.35rem);
-            line-height: 1.6;
-            color: $p9-muted;
+            line-height: 1.7;
+            color: $p9-ink;
             max-width: 60ch;
 
             strong {
